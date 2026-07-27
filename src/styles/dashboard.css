@@ -1,0 +1,38 @@
+.dashboard h2 {
+
+margin-bottom:30px;
+
+}
+
+
+.cards {
+
+display:flex;
+
+gap:25px;
+
+}
+
+
+.card {
+
+background:white;
+
+padding:25px;
+
+width:220px;
+
+border-radius:12px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+}
+
+
+.card h3 {
+
+font-size:32px;
+
+margin-bottom:10px;
+
+}
